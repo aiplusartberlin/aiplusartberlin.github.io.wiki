@@ -1,1 +1,1 @@
-Welcome to the aiplusartberlin.github.io wiki!
+Welcome to the `ai+art//berlin` wiki!
